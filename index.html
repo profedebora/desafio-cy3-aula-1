@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Desafio do Aventureiro JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🛡️ Guilda dos Programadores</h1>
+        
+        <section class="card">
+            <h2>O Labirinto dos Condicionais</h2>
+            <p>Para onde você deseja seguir?</p>
+            <button onclick="escolhaCaminho('esquerda')">Esquerda (Rugido)</button>
+            <button onclick="escolhaCaminho('direita')">Direita (Silêncio)</button>
+            <button onclick="escolhaCaminho('ficar parado')">Ficar Parado</button>
+            <p id="resultado-labirinto" class="feedback"></p>
+        </section>
+
+        <section class="card">
+            <h2>Cadastro de Aventureiro</h2>
+            <div class="form-group">
+                <input type="text" id="nome" placeholder="Nome do Herói">
+                <input type="text" id="email" placeholder="email@reino.com">
+                <button id="btn-enviar">Enviar Dados</button>
+            </div>
+            <p id="msg-form" class="feedback"></p>
+        </section>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
